@@ -1,3 +1,4 @@
+[[images/dice.png]]
 # D-SPACE4Cloud Plugin
 Welcome to the DICE Optimisation plugin wiki!
 
