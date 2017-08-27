@@ -12,7 +12,7 @@ Index
 * [[Usage Scenarios|Optimization Tool Usage Scenarios]]
 * [[Architecture|Optimization Tool Architecture]]
 
-### D-SPACE4Cloud Eclipse Plug-in:
+### D-SPACE4Cloud Plug-in:
 * [[Installation|Installation]]
 * [[Getting Started|Getting Started]]
 * [[Usage|Usage]]
