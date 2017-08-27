@@ -1,5 +1,3 @@
-[[images/dice_logo.png]]
-
 Index
 ===============
 
