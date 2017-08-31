@@ -7,7 +7,7 @@ clusters, but care should be taken in the interpretation of results. In the form
 model provides the mean completion time/throughput for every job class. On the other hand, if the
 scheduler is configured in work conserving, then the performance metrics we obtain are an approximation
 due to possible performance gains when resources are exploited by other classes instead of lying idle.
-SWNs and QN models are described in DICE Deliverables [D3.4](http://wp.doc.ic.ac.uk/dice-h2020/wp-content/uploads/sites/75/2017/08/D3.4_DICE-simulation-tools-Final-version.pdf) and D3.8.
+SWNs and QN models are described in DICE Deliverables [D3.4](http://wp.doc.ic.ac.uk/dice-h2020/wp-content/uploads/sites/75/2017/08/D3.4_DICE-simulation-tools-Final-version.pdf) and [D3.8](http://wp.doc.ic.ac.uk/dice-h2020/wp-content/uploads/sites/75/2016/08/D3.8_DICE-optimization-tools-Initial-version.pdf).
 
 **D-SPACE4Cloud** follows the Service Oriented Architecture (SOA) pattern. Its architecture (see
 Figure 1), in fact, encompasses a set of services that can be roughly aggregated in three tiers. The first
