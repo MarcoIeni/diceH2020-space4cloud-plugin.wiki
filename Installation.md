@@ -1,5 +1,4 @@
-This page provides a user guide for the installation of the **D-SPACE4Cloud** Eclipse plug-in. The
-description of the frontend and backend components is available in the DICE Deliverable D3.8.
+This page provides a user guide for the installation of the **D-SPACE4Cloud** Eclipse plug-in. The complete description is available in the DICE Deliverable [D3.9](http://wp.doc.ic.ac.uk/dice-h2020/wp-content/uploads/sites/75/2017/08/D3.9_DICE-optimization-tools-Final-version.pdf). The description of the frontend and backend components is reported in the DICE Deliverable [D3.8](http://wp.doc.ic.ac.uk/dice-h2020/wp-content/uploads/sites/75/2016/08/D3.8_DICE-optimization-tools-Initial-version.pdf).
 
 The Eclipse plug-in (the current supported version is Neon available at http://www.eclipse.org/neon/) can be installed by performing the following steps:
 * Download and run Eclipse
