@@ -6,7 +6,7 @@ the results of the optimization process.
 The main screenshots of **D-SPACE4Cloud** Eclipse plug-in are proposed in Figure 1–Figure 10. The
 plug-in implements a five step wizard whose windows change according to the selected technology and
 target deployment. In this section we will provide an overview of the plug-in usage when the Spark
-technology and public cloud deployment are selected. The complete description is reported in the [[Usage|Usage]] page. :thumbsup:
+technology and public cloud deployment are selected. The complete description is reported in the [[Usage|Usage]] page.
 
 In particular, Figure 1 shows the initial window of the **D-SPACE4Cloud**. The project window depicts,
 as an example, a Spark application DTSM model. The optimization tool starts pressing button
