@@ -1,12 +1,12 @@
-In this page we provide detailed documentation for the **D-SPACE4Cloud** Eclipse plug-in GUI. As
-discussed in Section 4.1, the plug-in implements a five step wizard whose windows change according to
+In this page we provide detailed documentation for the **D-SPACE4Cloud** Optimisation plug-in for Storm technology. As
+discussed the [[Getting-Started|Getting-Started]] page, the plug-in implements a five step wizard whose windows change according to
 the selected technology and target deployment.
 
-Section 4.1 provides an overview of the plug-in usage when the Spark technology and public cloud
+The Getting-Started page provides an overview of the plug-in usage when the Spark technology and public cloud
 deployment are selected. In this section, we report the description of the windows specific for the private
 deployment and Storm technology.
 
-As discussed in Section 4.1, the optimization wizard start pressing button 1 in Figure 1 or alternatively
+The optimization wizard start pressing button 1 in Figure 1 or alternatively
 selecting the entry **Optimization Wizard** from the menu reported Figure 2.
 
 [[images/plugin/figure1.png]]
@@ -45,8 +45,8 @@ reported in Figure 5.
 
 _Figure 5: Wizard step 2. Specifying private deployment (physical servers)_
 
-All the Eclipse plug-in settings (e.g., simulator to be used, front-end and back-end end-points, path
-of the JMT pre-processor needed to transform PNML files for the JMT simulator, see also Appendix C) can be set through the window shown in Figure 6 which can be accessed through the the Window->Preferences menu selecting afterwards **D-SPACE4Cloud** plug-in.
+All the Optimisation plug-in settings (e.g., simulator to be used, front-end and back-end end-points, path
+of the JMT pre-processor needed to transform PNML files for the JMT simulator) can be set through the window shown in Figure 6 which can be accessed through the the Window->Preferences menu selecting afterwards **D-SPACE4Cloud** plug-in.
 
 
 [[images/usage/figure7.png]]
