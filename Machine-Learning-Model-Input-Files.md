@@ -1,9 +1,9 @@
 This page discusses examples of the ML model file, which can be provided with the premium version
 of **D-SPACE4Cloud** and, usually, allows to speed up significantly the optimization time providing a
-promising initial solution to the HC algorithm. Such a JSON object is meant to provide all the parameters
-relevant for the application of a support vector regression (SVR) model, as described in Section D.3.
+promising initial solution to the Hill Climbing algorithm implemented. Such a JSON object is meant to provide all the parameters
+relevant for the application of a support vector regression (SVR) model.
 
-The listing shown below contains a dictionary that associates queries, here Q1, to the respective ML profiles. These,
+The listing shown below contains a dictionary that associates queries, here Q1 (see DICE Deliverable [D3.9](http://wp.doc.ic.ac.uk/dice-h2020/wp-content/uploads/sites/75/2017/08/D3.9_DICE-optimization-tools-Final-version.pdf)), to the respective ML profiles. These,
 in turn, contain all the parameters needed to apply a linear SVR model: the mean (mu) and standard
 deviation (sigma) used for data normalization, for all the features and for the response time to provide
 as output, in addition to the constant term (b) and the coefficients (w) of the regression line.
