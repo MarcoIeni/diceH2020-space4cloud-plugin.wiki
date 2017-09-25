@@ -68,8 +68,7 @@ _Figure 7: Spark and Hadoop MapReduce optimization constraints_
 
 When also the optimization constraints are specified, the end user can press the Finish button. Then
 the window in Figure 8 is shown and the optimization process starts. When the final solution is obtained,
-the window in Figure 9 is displayed and the results can be downloaded by pressing the main window
-buttons 2 or 3 (according to public or private deployments). Note that, the DDSM model selected in
+the window in Figure 9 is displayed and the results can be downloaded by selecting the entry "Show Public Results" or "Show Private Results" (according to public or private deployments) from the menu in Figure 1. Note that, the DDSM model selected in
 the previous steps will be automatically updated while additional files or information can de obtained
 through the window in Figure 10 like **D-SPACE4Cloud** start time or the cost of the final solution found.
 The results window allows also to cancel or restart an optimization process if it failed for any issues and
