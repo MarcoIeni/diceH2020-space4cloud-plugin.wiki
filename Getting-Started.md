@@ -9,8 +9,7 @@ target deployment. In this section we will provide an overview of the plug-in us
 technology and public cloud deployment are selected. The complete description is reported in the [[Usage|Usage]] page.
 
 In particular, Figure 1 shows the initial window of the **D-SPACE4Cloud**. The project window depicts,
-as an example, a Spark application DTSM model. The optimization tool starts pressing button
-1.
+as an example, a Spark application DTSM model. The optimization tool starts pressing the "Optimization Wizard" entry.
 
 [[images/plugin/figure1.png]]
 
