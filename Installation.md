@@ -12,3 +12,7 @@ site to work with and install all the plugins under this namespace
 * Select the Help -> Install New Software menu item
 * Select "https&#58;//dice-project.github.io/DICE-Optimisation-Plugin/updates" as a software
 site to work with and install **D-SPACE4Cloud**
+
+
+
+IMPORTANT: the plugin will not work inside a standard Eclipse installation, you have to run it inside the [DICE IDE](https://github.com/dice-project/DICE-Platform).
