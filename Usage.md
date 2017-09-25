@@ -6,7 +6,7 @@ The Getting-Started page provides an overview of the plug-in usage when the Spar
 deployment are selected. In this section, we report the description of the windows specific for the private
 deployment and Storm technology.
 
-The optimization wizard start pressing button the entry **Optimization Wizard** from the menu in Figure 1.
+The optimization wizard starts selecting the entry **Optimization Wizard** from the menu in Figure 1.
 
 [[images/plugin/figure1.png]]
 
