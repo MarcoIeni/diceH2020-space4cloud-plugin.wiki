@@ -10,5 +10,5 @@ site to work with and install all the plugins under this namespace
 * Expand the Modeling tree item
 * Install the UML2 Extender SDK plugin
 * Select the Help -> Install New Software menu item
-* Select "https&#58;//github.com/dice-project/DICE-Optimisation-Plugin" as a software
+* Select "https&#58;//dice-project.github.io/DICE-Optimisation-Plugin/updates" as a software
 site to work with and install **D-SPACE4Cloud**
